@@ -150,12 +150,26 @@
    (mountainbasesuntakehome)
    (mountainbase)
    (mountainbase_takehome)
+   (warawara)
    (boardwalk)
    (boardwalktakehome)
+   (boardwalk_e3)
    (bridge)
+   (bridge_e3)
    (rooftop)
+   (rooftop_e3)
    (mansion)
-   (forest))
+   (mansion_e3)
+   (highschool)
+   (highschool_takehome)
+   (highschool_e3)
+   (powerstation)
+   (powerstation_takehome)
+   (powerstation_e3)
+   (forest)
+   (green)
+   (temp)
+   )
 #define CHARACTERS
 ((dc1_angel
       (viseme
@@ -903,7 +917,9 @@
             (rival_outfit oblio04)
             (backup_rival_outfit rasa05)
             (backup_dancers dcypher01)
-            (screen_name crew_look))))
+            (screen_name crew_look))
+		
+			))
    (ninjaman
       (viseme
          "char/main/dancer/ninjaman01/viseme.milo")
@@ -936,7 +952,8 @@
             (rival_outfit robotb01)
             (backup_rival_outfit rasa05)
             (backup_dancers ninja01)
-            (screen_name crew_look))))
+            (screen_name crew_look))
+		))
    (iconmanblue
       (viseme
          "char/main/dancer/iconmanblue01/viseme.milo")
@@ -2145,6 +2162,90 @@
          )
       )
    )
+   (billiejoe
+      (viseme "char/main/dancer/billiejoe01/viseme.milo")
+	  (gender kGenderMale)
+	  (playable FALSE)
+      (outfits
+         (billiejoe01
+            (model "char/main/dancer/billiejoe01.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+		 (billiejoe02
+            (model "char/main/dancer/billiejoe02.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+		 (billiejoe03
+            (model "char/main/dancer/billiejoe03.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+      )
+   )
+   (trecool
+      (viseme "char/main/dancer/trecool01/viseme.milo")
+	  (gender kGenderMale)
+	  (playable FALSE)
+      (outfits
+         (trecool01
+            (model "char/main/dancer/trecool01.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+		 (trecool02
+            (model "char/main/dancer/trecool02.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+		 (trecool03
+            (model "char/main/dancer/trecool03.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+      )
+   )
+   (mikedirnt
+      (viseme "char/main/dancer/mikedirnt01/viseme.milo")
+	  (gender kGenderMale)
+	  (playable FALSE)
+      (outfits
+         (mikedirnt01
+            (model "char/main/dancer/mikedirnt01.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+		 (mikedirnt02
+            (model "char/main/dancer/mikedirnt02.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+		 (mikedirnt03
+            (model "char/main/dancer/mikedirnt03.milo")
+            (rival_outfit rasa05)
+            (backup_rival_outfit rasa05)
+            (backup_dancers skeleton01)
+            (screen_name crew_look)
+         )
+      )
+   )
    	(miku
       (gender kGenderFemale)
 	  (playable FALSE)
@@ -2323,7 +2424,7 @@
    (doll
       (gender kGenderFemale)
       (playable FALSE)
-	  (viseme "char/main/dancer/kerith01/viseme.milo")
+	  (viseme "char/main/dancer/doll01/viseme.milo")
       (outfits
          (doll01
             (model
@@ -2457,6 +2558,18 @@
             (backup_rival_outfit mo04)
             (backup_dancers dcoy02)
             (screen_name street_style))))
+   (cube
+      (gender kGenderMale)
+      (playable FALSE)
+	  (viseme "char/main/dancer/robot01/viseme.milo")
+      (outfits
+         (cube01
+            (model
+               "char/main/dancer/cube01.milo")
+            (rival_outfit angel01)
+            (backup_rival_outfit angel02)
+            (backup_dancers skeleton01)
+            (screen_name cube_look))))
    (sade
       (viseme
          "char/main/dancer/hidef01_bd01/viseme.milo")
@@ -2479,10 +2592,15 @@
             (screen_name street_style)))))
 #ifndef _SHIP
 #define MILO_VENUES
-(beachfront beachfront_takehome yacht yacht_takehome minigolf minigolf_takehome subway subwaytakehome skyscraper skyscrapertakehome mountainbasesun mountainbasesuntakehome mountainbase mountainbase_takehome dci rollerrink streetside houseparty dclive throneroom bid glitterati arttest default powerstation highschool boardwalk boardwalktakehome bridge rooftop mansion forest)
+(beachfront beachfront_takehome yacht yacht_takehome minigolf minigolf_takehome subway subwaytakehome skyscraper skyscrapertakehome mountainbasesun mountainbasesuntakehome mountainbase mountainbase_takehome dci rollerrink streetside houseparty dclive throneroom bid glitterati arttest default powerstation powerstation_e3 powerstation_takehome highschool highschool_e3 highschool_takehome boardwalk boardwalk_e3 boardwalktakehome bridge bridge_e3 rooftop rooftop_e3 mansion mansion_e3 forest temp green warawara)
 #define MILO_CHARACTERS
-	(doll01
+	(
+	billiejoe01
+	billiejoe02
+	billiejoe03
+	doll01
 	doll03
+	cube01
  	cyn01
  	cyn03
  	ddronen01
@@ -2497,6 +2615,9 @@
  	grim01
  	heavy01
  	heavy02
+	mikedirnt01
+	mikedirnt02
+	mikedirnt03
 	sniper01
 	sniper02
  	john01
@@ -2511,6 +2632,9 @@
 	bird01
 	friend01
 	ryan01
+	trecool01
+	trecool02
+	trecool03
  	dc1_angel01
  	dc1_angel02
  	dc1_aubrey01
@@ -2807,7 +2931,7 @@
    (ninjaman06 ninjaman01)
    (ninjawoman02 ninjawoman02)
    (ninjawoman01 ninjawoman01)
-   (ninjawoman03 ninjawoman01)
+   (ninjawoman03 ninjawoman03)
    (ninjawoman04 ninjawoman01)
    (ninjawoman05 ninjawoman01)
    (ninjawoman06 ninjawoman01)
@@ -2938,6 +3062,18 @@
    (helicopter04 helicopter01)
    (helicopter05 helicopter01)
    (helicopter06 helicopter01)
+   (billiejoe01 billiejoe01)
+   (billiejoe02 billiejoe02)
+   (billiejoe03 billiejoe03)
+   (billiejoe04 billiejoe03)
+   (billiejoe05 billiejoe03)
+   (billiejoe06 billiejoe03)
+   (cube01 cube01)
+   (cube02 cube01)
+   (cube03 cube01)
+   (cube04 cube01)
+   (cube05 cube01)
+   (cube06 cube01)
    (cyn01 cyn01)
    (cyn02 cyn01)
    (cyn03 cyn01)
@@ -2968,14 +3104,12 @@
    (femsinger04 femsinger01)
    (femsinger05 femsinger01)
    (femsinger06 femsinger01)
-   
    (freddy01 freddy01)
    (freddy02 freddy01)
    (freddy03 freddy01)
    (freddy04 freddy01)
    (freddy05 freddy01)
    (freddy06 freddy01)
-   
    (friend01 friend01)
    (friend02 friend01)
    (friend03 friend01)
@@ -3006,6 +3140,12 @@
    (john04 john02)
    (john05 john02)
    (john06 john02)
+   (mikedirnt01 mikedirnt01)
+   (mikedirnt02 mikedirnt02)
+   (mikedirnt03 mikedirnt03)
+   (mikedirnt04 mikedirnt03)
+   (mikedirnt05 mikedirnt03)
+   (mikedirnt06 mikedirnt03)
    (miku01 miku01)
    (miku02 miku01)
    (miku03 miku01)
@@ -3042,6 +3182,12 @@
    (teto04 teto01)
    (teto05 teto01)
    (teto06 teto01)
+   (trecool01 trecool01)
+   (trecool02 trecool02)
+   (trecool03 trecool03)
+   (trecool04 trecool03)
+   (trecool05 trecool03)
+   (trecool06 trecool03)
    (walter01 walter01)
    (walter02 walter01)
    (walter03 walter01)
@@ -3175,7 +3321,7 @@
       )
    )
    (crew15
-      (characters walter heavy sniper)
+      (characters walter heavy sniper cube)
       (venue dclive)
       (colors
          (0.99 0.0 0.56)
@@ -3198,9 +3344,17 @@
          (0.36 0.93 1.0)
       )
    )
+   (crew18
+      (characters billiejoe trecool mikedirnt)
+      (venue dclive)
+      (colors
+         (0.99 0.0 0.56)
+         (0.36 0.93 1.0)
+      )
+   )
    )
 #define SELECTABLE_CREWS
-(bd_dancers crew01 crew03 crew04 crew02 crew05 crew11 crew07 crew06 crew08 crew09 crew10 crew12 crew13 crew14 crew15 crew16 crew17)
+(bd_dancers crew01 crew03 crew04 crew02 crew05 crew11 crew07 crew06 crew08 crew09 crew10 crew12 crew18 crew13 crew14 crew15 crew16 crew17)
 #define CHARCLIP_SKELETONS
 (male female ricardo chanel devin frenchy marcos male_turbo female_turbo spikey nick kunle torey)
 #define kAccomplishmentTypeUnique
